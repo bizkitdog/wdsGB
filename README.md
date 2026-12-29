@@ -11,6 +11,10 @@ see the original versions [`README.md`](https://github.com/SaveMe5656/water-drin
 - soundtrack consisting of a chiptune rendition of the kevin mcleod song 'sneaky snitch' and a basic game over theme.
 - drinking and drowning sound effects.
 
+## building
+- download GB Studio, and this projects source code, and import `Water Drinking Simulator.gbsproj` into GB Studio.
+- on the navigation bar, navigate, `Game`>`Export As`>`Export ROM` (or one of the other options depending on your needs.)
+
 ## credits
 thanks to;
 
