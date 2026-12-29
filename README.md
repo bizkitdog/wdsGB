@@ -6,7 +6,7 @@ a demake of [water drinking simulator](https://saveme5656.github.io/water-drinki
 see the original version's [`README.md`](https://github.com/SaveMe5656/water-drinking-simulator/blob/main/README.md) for main details
 
 ## features
-- all gameplay features other than gameplay modifiers are in tact from the original
+- all gameplay features from the original in tact other than gameplay modifiers
 - color mode
 - settings menu accessible from the main gameplay screen, allows toggling sound options; saving game data; (high score, sound setting values) and viewing credits.
 - soundtrack consisting of a chiptune rendition of the kevin mcleod song 'sneaky snitch' and a basic game over theme.
