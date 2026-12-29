@@ -1,7 +1,7 @@
 \*drinks bitcrushed water\*
 
-# water drinking simulator for the nintendo gameboy
-a demake of water drinking simulator for the nintendo gameboy system, made using GB Studio
+# water drinking simulator for the Nintendo Game Boy
+a demake of (water drinking simulator)[https://saveme5656.github.io/water-drinking-simulator/] for the Nintendo Game Boy system, made using GB Studio
 
 ## about
 see the original version's [`README.md`](https://github.com/SaveMe5656/water-drinking-simulator/blob/main/README.md) for main details
@@ -17,9 +17,9 @@ see the original version's [`README.md`](https://github.com/SaveMe5656/water-dri
 thanks to,
 
 
-[@saveme5656](https://github.com/saveme5656), for creating the original game
+[@saveme5656](https://github.com/saveme5656), for creating the original game, and some playtesting
 
-motdab for creating the original art assets
+motdab for creating the original art assets, and some playtesting
 
 created using [GB Studio](https://github.com/chrismaltby/gb-studio)
 
