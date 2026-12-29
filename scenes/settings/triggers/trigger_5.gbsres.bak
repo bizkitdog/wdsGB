@@ -1,0 +1,59 @@
+{
+  "_resourceType": "trigger",
+  "id": "2885d6cd-913a-4719-9423-17d10bf6100d",
+  "name": "",
+  "prefabId": "",
+  "x": 4,
+  "y": 6,
+  "symbol": "trigger_4",
+  "prefabScriptOverrides": {},
+  "width": 12,
+  "height": 1,
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Select a\nwater speed."
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "66360478-a5d4-4ba0-ae7b-d241f9171755"
+    },
+    {
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "8",
+        "items": 3,
+        "option1": "Slow",
+        "option2": "Med. (Default)",
+        "option3": "Quick",
+        "option4": "",
+        "option5": "",
+        "option6": "",
+        "option7": "",
+        "option8": "",
+        "cancelOnB": false,
+        "layout": "dialogue"
+      },
+      "id": "0837e86f-3266-4570-ba44-abd8c174e93a"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 4
+}

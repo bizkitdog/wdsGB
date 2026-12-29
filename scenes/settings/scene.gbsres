@@ -1,0 +1,44 @@
+{
+  "_resourceType": "scene",
+  "id": "5c3aefa5-2698-42da-97c4-a6d6125a3bc6",
+  "_index": 3,
+  "type": "POINTNCLICK",
+  "name": "settings",
+  "symbol": "scene_4",
+  "x": 280,
+  "y": 32,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "99d10ef7-eb10-4de9-9686-d6eab824d91a",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "default-bg-3",
+    "default-bg-1",
+    "default-ui",
+    "",
+    "",
+    "",
+    "",
+    "default-ui"
+  ],
+  "spritePaletteIds": [
+    "default-bg-1"
+  ],
+  "autoFadeSpeed": 1,
+  "autoFadeEventCollapse": true,
+  "playerSpriteSheetId": "4e0a3409-e67e-4be2-98d0-08315ea5ea3f",
+  "script": [
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "default-bg-4"
+      },
+      "id": "e18b5291-d906-46fb-b1f8-2c14b52532f5"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "00168+"
+}
