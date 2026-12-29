@@ -6,6 +6,12 @@ a demake of water drinking simulator for the nintendo gameboy system, made using
 ## about
 see the original version's [`README.md`](https://github.com/SaveMe5656/water-drinking-simulator/blob/main/README.md) for main details
 
+## features
+- all gameplay features other than gameplay modifiers are in tact
+- color mode
+- settings menu accessible from the main gameplay screen, allows toggling sound options; saving game data; (high score, sound setting values) and viewing credits.
+- soundtrack consisting of a chiptune rendition of the kevin mcleod song 'sneaky snitch' and a basic game over theme.
+- drinking and drowning sound effects.
 
 ## credits
 thanks to,
@@ -17,4 +23,8 @@ motdab for creating the original art assets
 
 created using [GB Studio](https://github.com/chrismaltby/gb-studio)
 
-sound effect converted using [Robot Text-To-WAV for GB Studio + WAV converter](https://2ndlawgames.itch.io/text-to-wav)
+sound effects converted using [Robot Text-To-WAV for GB Studio + WAV converter](https://2ndlawgames.itch.io/text-to-wav)
+
+Kevin MacLeod [(incompetech)](https://incompetech.com/) for the original composition of 'Sneaky Snitch'
+
+### absolutely no generative ai was used in any capacity for this project
