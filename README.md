@@ -1,4 +1,8 @@
 \*drinks bitcrushed water\*
+
+
+<img width="1000" height="989" alt="wdsgb box" src="https://github.com/user-attachments/assets/4ccb9eca-d513-4390-aab3-77708a05e840" />
+
 # water drinking simulator for the Nintendo Game Boy
 a demake of [water drinking simulator](https://saveme5656.github.io/water-drinking-simulator/) for the Nintendo Game Boy, made using [GB Studio](https://www.gbstudio.dev/).
 
